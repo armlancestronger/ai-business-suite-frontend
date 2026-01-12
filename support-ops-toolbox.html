@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Support Ops Toolbox</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Support Ops Toolbox</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="trial.html">Start Free Trial</a>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Support</h2>
+      <input id="supportInput" placeholder="Describe the issue..." />
+      <button onclick="callSupport()">Send</button>
+      <pre id="supportOutput"></pre>
+    </section>
+
+    <section>
+      <h2>Sales Email</h2>
+      <input id="salesEmailInput" placeholder="Describe the offer..." />
+      <button onclick="callSalesEmail()">Send</button>
+      <pre id="salesEmailOutput"></pre>
+    </section>
+
+    <section>
+      <h2>Sales Chat</h2>
+      <input id="salesChatInput" placeholder="Chat context..." />
+      <button onclick="callSalesChat()">Send</button>
+      <pre id="salesChatOutput"></pre>
+    </section>
+
+    <section>
+      <h2>Marketing</h2>
+      <input id="marketingInput" placeholder="Campaign idea..." />
+      <button onclick="callMarketing()">Send</button>
+      <pre id="marketingOutput"></pre>
+    </section>
+  </main>
+
+  <script>
+    const BACKEND_URL = 'https://ai-business-suite-production.up.railway.app';
+  </script>
+  <script src="channels/email.js"></script>
+  <script src="channels/messenger.js"></script>
+  <script src="channels/whatsapp.js"></script>
+  <script src="channels/social.js"></script>
+  <script src="agents/support.js"></script>
+  <script src="agents/sales.js"></script>
+  <script src="agents/marketing.js"></script>
+</body>
+</html>
+

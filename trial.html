@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Start Free Trial - AI Business Suite</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Start Your Free Trial</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="support-ops-toolbox.html">Support Ops Toolbox</a>
+      <a href="pricing.html">Pricing</a>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <form onsubmit="submitTrial(event)">
+        <label>
+          Name
+          <input id="trialName" required />
+        </label>
+        <label>
+          Email
+          <input id="trialEmail" type="email" required />
+        </label>
+        <label>
+          Company
+          <input id="trialCompany" />
+        </label>
+        <label>
+          Primary use case
+          <input id="trialUseCase" placeholder="Support, sales, marketing..." />
+        </label>
+        <button type="submit">Start Trial</button>
+      </form>
+      <pre id="trialOutput"></pre>
+    </section>
+  </main>
+
+  <script>
+    const BACKEND_URL = 'https://ai-business-suite-production.up.railway.app';
+  </script>
+  <script src="script.js"></script>
+</body>
+</html>
